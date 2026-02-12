@@ -15,4 +15,3 @@ python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
 
-#Рамоту сделал Назаркин М.П
